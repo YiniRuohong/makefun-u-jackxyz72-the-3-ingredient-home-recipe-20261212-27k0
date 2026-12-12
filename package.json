@@ -1,0 +1,15 @@
+{
+  "name": "makefun-u-jackxyz72-the-3-ingredient-home-recipe-20261212-27k0",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Writes the bounty artifact with an AI-built Node program.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node main.ts"
+  },
+  "license": "MIT",
+  "author": "YiniRuohong"
+}
